@@ -29,3 +29,15 @@ void UWarriorFunctionLibrary::RemoveGameplayFromActorIfFound(AActor* InActor, FG
 		ASC->RemoveLooseGameplayTag(TagToRemove);
 	}
 }
+
+bool UWarriorFunctionLibrary::NativeDoesActorHaveTag(AActor* InActor,FGameplayTag TagToCheck)
+{
+	UWarriorAbilitySystemComponent* ASC= NativeGetWarriorASCFromActor(InActor);
+	return ASC->HasMatchingGameplayTag(TagToCheck);
+}
+
+void UWarriorFunctionLibrary::BP_DoesActorHaveTag(AActor* InActor,FGameplayTag TagToCheck,EWarriorConfirmType& OutConfirmType)
+{
+	OutConfirmType=NativeDoesActorHaveTag(InActor,TagToCheck) ? EWarriorConfirmType::Yes : EWarriorConfirmType::No;
+}
+
