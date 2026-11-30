@@ -6,9 +6,9 @@
 
 #include "WarriorStructTypes.generated.h"
 
+class UWarriorHeroGameplayAbility;
 class UInputMappingContext;
 class UWarriorHeroLinkedAnimLayer;
-class UWarriorGameplayAbility;
 USTRUCT(BlueprintType)
 struct FWarriorHeroAbilitySet
 {
@@ -18,7 +18,7 @@ struct FWarriorHeroAbilitySet
 	FGameplayTag InputTag;
 	
 	UPROPERTY(EditDefaultsOnly,BlueprintReadOnly)
-	TSubclassOf<UWarriorGameplayAbility> AbilityToGrant;
+	TSubclassOf<UWarriorHeroGameplayAbility> AbilityToGrant;
 	
 	bool IsValid() const;
 };
@@ -35,5 +35,5 @@ struct FWarriorHeroWeaponData
 	UInputMappingContext* WeaponInputMappingContext;
 	
 	UPROPERTY(EditDefaultsOnly,BlueprintReadOnly,meta=(Categories="InputTag"))
-	TArray<FWarriorHeroAbilitySet> DefaultWeaponAbilitieses;
+	TArray<FWarriorHeroAbilitySet> DefaultWeaponAbilities;
 };

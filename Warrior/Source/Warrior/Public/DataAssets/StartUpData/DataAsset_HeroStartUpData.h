@@ -19,5 +19,5 @@ public:
 	
 private:
 	UPROPERTY(EditDefaultsOnly,Category="StartUpData",meta=(TitleProperty="InputTag"))
-	TArray<FWarriorHeroAbilitySet> HeroStartAbilitiySets;
+	TArray<FWarriorHeroAbilitySet> HeroStartAbilitySets;
 };
