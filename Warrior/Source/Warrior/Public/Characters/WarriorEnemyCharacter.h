@@ -20,4 +20,6 @@ public:
 protected:
 	UPROPERTY(VisibleAnywhere,BlueprintReadOnly,Category="Combat")
 	UEnemyCombatComponent* EnemyCombatComponent;
+public:
+	FORCEINLINE UEnemyCombatComponent* GetEnemyCombatComponent() const {return EnemyCombatComponent;}
 };
