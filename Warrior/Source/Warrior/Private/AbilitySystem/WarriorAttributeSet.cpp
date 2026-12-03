@@ -3,3 +3,7 @@
 
 #include "AbilitySystem/WarriorAttributeSet.h"
 
+UWarriorAttributeSet::UWarriorAttributeSet()
+{
+	
+}
