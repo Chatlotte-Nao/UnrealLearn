@@ -9,6 +9,13 @@
 
 class AWarriorWeaponBase;
 struct FGameplayTag;
+UENUM(BlueprintType)
+enum class EToggleDamgeType:uint8
+{
+	CurrentEquippedWeapon,
+	LeftHand,
+	RightHand
+};
 /**
  * 
  */
@@ -30,6 +37,9 @@ public:
 	
 	UFUNCTION(BlueprintCallable,Category="Warriror|Combat")
 	AWarriorWeaponBase* GetCharacterCurrentEquippedWeapon() const ;
+	
+	UFUNCTION(BlueprintCallable,Category="Warriror|Combat")
+	void ToggleWeaponCollision(bool bShouldEnable,EToggleDamgeType ToggleDamageType = EToggleDamgeType::CurrentEquippedWeapon);
 	
 private:
 	TMap<FGameplayTag,AWarriorWeaponBase*> CharacterCarriedWeaponMap;
