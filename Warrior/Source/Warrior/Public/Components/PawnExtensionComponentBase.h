@@ -16,6 +16,7 @@ class WARRIOR_API UPawnExtensionComponentBase : public UActorComponent
 	GENERATED_BODY()
 
 	//返回指定类型Pawn
+protected:
     	template <class T>
     	T* GetOwningPawn() const
     	{
