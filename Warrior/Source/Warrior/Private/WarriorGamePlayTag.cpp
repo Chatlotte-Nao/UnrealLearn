@@ -27,4 +27,6 @@ namespace WarriorGamePlayTags
 	UE_DEFINE_GAMEPLAY_TAG(Enemy_Weapon,"Enemy.Weapon");
 	/* Shared tags */
 	UE_DEFINE_GAMEPLAY_TAG(Shared_Event_Melee,"Shared.Event.Melee");
+	
+	UE_DEFINE_GAMEPLAY_TAG(Shared_SetByCaller_BaseDamage,"Shared.SetByCaller.BaseDamage");
 }
