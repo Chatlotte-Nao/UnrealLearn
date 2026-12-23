@@ -41,9 +41,19 @@ void UHeroCombatComponent::OnHitTargetActor(AActor* HitActor)
 		WarriorGamePlayTags::Shared_Event_MeleeHit,
 		Data
 	);
+	
+	UAbilitySystemBlueprintLibrary::SendGameplayEventToActor(
+	GetOwningPawn(),
+	WarriorGamePlayTags::Player_Event_HitPause,
+	FGameplayEventData()
+);
 }
 
 void UHeroCombatComponent::OnWeaponPulledFromTargetActor(AActor* InteractedActor)
 {
-	
+	UAbilitySystemBlueprintLibrary::SendGameplayEventToActor(
+	GetOwningPawn(),
+	WarriorGamePlayTags::Player_Event_HitPause,
+FGameplayEventData()
+);
 }
